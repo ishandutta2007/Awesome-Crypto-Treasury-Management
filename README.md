@@ -46,6 +46,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Integral](https://integral.xyz/)** | On-chain treasury and DeFi operations platform providing portfolio management, execution, and risk tools for crypto treasuries. | Enterprise Quote Required | No free trial; demo only | $8.5M Funding |
 | **[Den](https://www.den.finance/)** | Treasury operations layer built on Safe, providing advanced transaction simulation, accounting, signer coordination, and policy tools. | Free to use (Network fees apply) | Network gas fees only | $7.3M Funding |
 | **[Request Finance](https://www.request.finance/)** | Crypto invoicing, payroll, expenses, and accounting platform that supports multi-chain payments and integrates with treasury workflows. | Starts at $300/month | Free plan for freelancers/contractors; 30-day free trial for paid plans | $5.5M+ Funding |
+| **[Bitpont](https://www.bitpont.com/treasury/base/bulk-payments/)** | Prepare USDC payroll on Base from a CSV, check token precision and review Safe payment batches. | Public planner and example available without sign-in | Up to 500 unique recipients per import and 50 transfers per Safe batch on Base | Not listed |
 
 ## 💻 Open-Source GitHub Projects
 - **[Snapshot](https://github.com/snapshot-labs)** [![GitHub stars](https://img.shields.io/github/stars/snapshot-labs/snapshot?style=social&color=white)](https://github.com/snapshot-labs/snapshot/stargazers)  
